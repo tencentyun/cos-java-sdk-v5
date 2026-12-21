@@ -4,7 +4,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>com.qcloud</groupId>
     <artifactId>cos_api</artifactId>
-    <version>5.6.283</version>
+    <version>5.6.283.2</version>
     <packaging>jar</packaging>
     <name>cos-java-sdk</name>
     <description>java sdk for qcloud cos</description>
@@ -12,8 +12,8 @@
 
     <licenses>
         <license>
-            <name>cos-java-sdk</name>
-            <url>https://github.com/tencentyun/cos-java-sdk-v5</url>
+            <name>MIT License</name>
+            <url>https://github.com/tencentyun/cos-java-sdk-v5/blob/master/LICENSE</url>
         </license>
     </licenses>
 
@@ -87,7 +87,7 @@
         <dependency>
             <groupId>com.tencentcloudapi</groupId>
             <artifactId>tencentcloud-sdk-java-kms</artifactId>
-            <version>3.1.1138</version>
+            <version>3.2.20</version>
             <exclusions>
                 <exclusion>
                     <groupId>log4j</groupId>
@@ -110,8 +110,8 @@
         </dependency>
         <dependency>
             <groupId>org.bouncycastle</groupId>
-            <artifactId>bcprov-jdk15on</artifactId>
-            <version>1.70</version>
+            <artifactId>bcprov-jdk18on</artifactId>
+            <version>1.84</version>
         </dependency>
 
         <dependency>
